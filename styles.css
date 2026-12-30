@@ -106,12 +106,12 @@ img{max-width:100%;display:block}
 }
 .hero-bg{position:absolute;inset:0}
 .hero-bg img{
-  width:100%;height:100%;object-fit:cover;opacity:.92;
+  width:100%;height:100%;object-fit:cover;opacity:1;
   animation:heroEntry 1.8s ease-out forwards, heroZoom 20s ease-in-out 1.8s infinite alternate;
 }
 @keyframes heroEntry{
   0%{opacity:0;transform:scale(1.08)}
-  100%{opacity:.92;transform:scale(1)}
+  100%{opacity:1;transform:scale(1)}
 }
 @keyframes heroZoom{
   0%{transform:scale(1) translateY(0)}
@@ -859,3 +859,17 @@ img{max-width:100%;display:block}
 }
 .hero-pills{margin-right:44px}
 .fs-label,.trip-period,.slidein-badge{font-size:.76rem!important}
+
+/* Portada: foto limpia con tarjeta */
+.hero-bg::before{background:none}
+.hero-pill{background:rgba(250,247,244,.92);color:var(--mid);border-color:rgba(255,255,255,.7)}
+@media(min-width:901px),(orientation:landscape) and (min-width:601px){
+.hero-bg::after{background:none}
+.hero-content{background:rgba(250,247,244,.84);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.7);border-radius:32px;margin:40px 0 40px 44px;padding:40px;width:min(500px,44vw);max-width:none}
+.hero h1{font-size:clamp(2rem,3.6vw,3.3rem)}
+.hero-scroll{visibility:hidden}
+}
+@media(min-width:901px) and (max-width:1180px){.hero-content{padding:28px;margin-left:28px}.hero-pills{display:none}}
+@media(max-width:900px) and (orientation:landscape) and (min-width:601px){.hero-wrap{padding:0}.hero-content{margin:20px;padding:20px 22px;width:50vw}.hero-sub{margin-bottom:18px}.hero-btns a{padding:11px 18px}}
+@media(min-width:901px) and (max-width:1180px){.hero-bg img{width:118%;max-width:none;object-position:0 30%}}
+@media(max-width:900px) and (orientation:landscape) and (min-width:601px){.hero-bg img{width:130%;max-width:none;object-position:0 25%}}
