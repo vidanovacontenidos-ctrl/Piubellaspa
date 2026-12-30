@@ -3,14 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Piu Bella Spa — Capacitación, Mentoría y Negocio Global en Bienestar</title>
-<meta name="description" content="Capacitación, mentoría y modelo de negocio global en la industria del bienestar. Piu Bella Spa — Marcela Viviana Miron, Directora Nu Skin.">
+<title>Più Bella Spa — Capacitación, Mentoría y Negocio Global en Bienestar</title>
+<meta name="description" content="Capacitación, mentoría y modelo de negocio global en la industria del bienestar. Più Bella Spa — Marcela Viviana Miron, Directora Nu Skin.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=1.0">
+<link rel="preload" as="image" href="img/logo/pre-anillo.png">
+<link rel="preload" as="image" href="img/logo/pre-letras.png">
+<link rel="icon" type="image/png" href="img/logo/emblema.png">
 </head>
 <body>
+<!-- PRELOADER: aparece una vez por visita. Para sacarlo, borrar este bloque. -->
+<div class="pre" id="pre" role="status" aria-label="Cargando Più Bella Spa">
+<div class="pre-emb"><img class="pre-anillo" src="img/logo/pre-anillo.png" alt=""><img class="pre-letras" src="img/logo/pre-letras.png" alt=""></div>
+<img class="pre-nombre" src="img/logo/pre-nombre.png" alt="">
+</div>
+<script>
+(function(){
+  var p=document.getElementById('pre'),h=document.documentElement,visto=false;
+  try{visto=sessionStorage.getItem('pbs-pre');sessionStorage.setItem('pbs-pre','1')}catch(e){}
+  if(visto||location.hash.length>1){p.remove();return}
+  h.classList.add('pre-on');
+  var t0=performance.now(),min=matchMedia('(prefers-reduced-motion:reduce)').matches?600:2300,listo=false;
+  function salir(){if(listo)return;listo=true;p.classList.add('fin');h.classList.remove('pre-on');setTimeout(function(){p.remove()},900)}
+  addEventListener('load',function(){setTimeout(salir,Math.max(0,min-(performance.now()-t0)))});
+  setTimeout(salir,4500);
+  p.addEventListener('click',salir);
+})();
+</script>
 <div class="scroll-progress" id="sp"></div>
 
 <a href="https://wa.me/5491162652028?text=Hola%2C%20quiero%20info%20sobre%20Piu%20Bella%20Spa" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
@@ -19,7 +40,7 @@
 
 <nav class="nav" id="mainNav">
 <div class="nav-inner">
-<a href="#hero" class="nav-logo">Piu Bella <span>Spa</span></a>
+<a href="#hero" class="nav-logo"><img src="img/logo/emblema.png" alt="" width="46" height="46">Più Bella <span>Spa</span></a>
 <button class="mob-tog" id="mt" aria-label="Menú"><span></span><span></span><span></span></button>
 <div class="nav-links" id="nl">
 <a href="paginas/capacitacion.html">Capacitación</a>
@@ -36,7 +57,7 @@
 <section class="hero" id="hero">
 <div class="hero-wrap">
 <div class="hero-bg">
-<img src="img/hero/hero-bg.jpg" alt="Piu Bella Spa — Bienestar y belleza">
+<img src="img/hero/hero-bg.jpg" alt="Più Bella Spa — Bienestar y belleza">
 </div>
 <div class="hero-vignette"></div>
 <div class="hero-content rv">
@@ -68,7 +89,7 @@
 <div class="trust-items">
 <span class="trust-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10A15.3 15.3 0 0112 2z"/></svg>Compañía global · NYSE</span>
 <span class="trust-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 8v4l3 3"/><circle cx="12" cy="12" r="10"/></svg>+40 años de trayectoria</span>
-<span class="trust-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="10" r="3"/><path d="M12 22s-8-4.5-8-11.8A8 8 0 0112 2a8 8 0 018 8.2c0 7.3-8 11.8-8 11.8z"/></svg>+50 mercados activos</span>
+<span class="trust-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="10" r="3"/><path d="M12 22s-8-4.5-8-11.8A8 8 0 0112 2a8 8 0 018 8.2c0 7.3-8 11.8-8 11.8z"/></svg>Cerca de 50 mercados activos</span>
 <span class="trust-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>Ciencia epigenética</span>
 </div>
 </div>
@@ -109,7 +130,7 @@
 </div>
 <div class="stats-grid rv">
 <div class="stat-item"><div class="stat-num"><span class="counter" data-target="40">0</span><span>+</span></div><div class="stat-text">Años de trayectoria en la industria global del bienestar.</div></div>
-<div class="stat-item"><div class="stat-num"><span class="counter" data-target="50">0</span><span>+</span></div><div class="stat-text">Mercados activos alrededor del mundo.</div></div>
+<div class="stat-item"><div class="stat-num"><span>~</span><span class="counter" data-target="50">0</span></div><div class="stat-text">Mercados activos alrededor del mundo.</div></div>
 <div class="stat-item"><div class="stat-num"><span class="counter" data-target="100">0</span><span>%</span></div><div class="stat-text">Capacitación y mentoría incluida desde el primer día.</div></div>
 </div>
 </div>
@@ -128,7 +149,7 @@
 <div class="feat-cards">
 <div class="feat-card rv d1"><h3>Ciencia y salud</h3><p>Sesiones con médicos, bioquímicos y especialistas. Desde epigenética hasta tecnología anti-edad.</p><div class="feat-tags"><span class="feat-tag">Epigenética</span><span class="feat-tag">Anti-edad</span><span class="feat-tag">Nutrición celular</span></div></div>
 <div class="feat-card rv d2"><h3>Finanzas y estrategia</h3><p>Economistas y asesores financieros enseñan a construir estabilidad a largo plazo.</p><div class="feat-tags"><span class="feat-tag">Educación financiera</span><span class="feat-tag">Diversificación</span><span class="feat-tag">Ingresos residuales</span></div></div>
-<div class="feat-card rv d3"><h3>Gobernanza y trazabilidad</h3><p>Compañía que cotiza en NYSE, con auditorías públicas e investigación propia en +50 mercados.</p><div class="feat-tags"><span class="feat-tag">NYSE</span><span class="feat-tag">Auditoría pública</span><span class="feat-tag">I+D propia</span></div></div>
+<div class="feat-card rv d3"><h3>Gobernanza y trazabilidad</h3><p>Compañía que cotiza en NYSE, con auditorías públicas e investigación propia en cerca de 50 mercados.</p><div class="feat-tags"><span class="feat-tag">NYSE</span><span class="feat-tag">Auditoría pública</span><span class="feat-tag">I+D propia</span></div></div>
 <div class="feat-card rv d4"><h3>Para todos los perfiles</h3><p>No necesitás experiencia previa. Nuestro onboarding te lleva de cero a confianza.</p><div class="feat-tags"><span class="feat-tag">Sin experiencia previa</span><span class="feat-tag">Mentoría semanal</span></div></div>
 </div>
 </div>
@@ -165,7 +186,7 @@
 <div class="founder-content rv-right">
 <span class="founder-eyebrow"><span class="dot"></span> La creadora</span>
 <h2 class="founder-name">Marcela Viviana Miron</h2>
-<p class="founder-title"><strong>Directora Nu Skin Enterprises INC</strong><br>Contadora Pública · Jefa de Sistemas<br>Fundadora de Piu Bella Spa</p>
+<p class="founder-title"><strong>Directora Nu Skin Enterprises INC</strong><br>Contadora Pública · Jefa de Sistemas<br>Fundadora de Più Bella Spa</p>
 <p class="founder-quote">"Pasé de la estabilidad corporativa a liderar un equipo global porque entendí algo: el bienestar no es solo un negocio, es una misión. Hoy combino mi formación en sistemas y finanzas con la ciencia epigenética para ayudar a otras personas a transformar sus vidas — con estructura, con datos y con corazón."</p>
 <div class="founder-stats">
 <div class="founder-stat"><div class="fs-num">+10<span> años</span></div><div class="fs-label">En la industria</div></div>
@@ -187,7 +208,7 @@
 <section class="sec bento-photo-sec">
 <div class="container">
 <div class="bento-photo-layout rv">
-<div class="bento-photo-img"><img src="img/capacitacion/charla-presentacion.jpg" alt="Charla de negocios Piu Bella Spa" loading="lazy"></div>
+<div class="bento-photo-img"><img src="img/capacitacion/charla-presentacion.jpg" alt="Charla de negocios Più Bella Spa" loading="lazy"></div>
 <div class="bento-photo-content">
 <span class="sec-eyebrow"><span class="dot"></span> Todo lo que necesitás</span>
 <h2>Diseñado en función de tus <em>objetivos.</em></h2>
@@ -238,34 +259,6 @@
 <a href="paginas/cuidado-piel.html" class="news-link">Leer más →</a>
 </div>
 </div>
-</div>
-</div>
-</div>
-</section>
-
-<!-- TESTIMONIALS (sin página propia) -->
-<section class="sec test-sec">
-<div class="container">
-<div class="sec-header rv">
-<span class="sec-eyebrow"><span class="dot"></span> Testimonios</span>
-<h2>¿Por qué confían en <em>Piu Bella Spa</em>?</h2>
-</div>
-<div class="test-big rv">
-<p class="test-q">"Piu Bella me ayudó a priorizar mi crecimiento personal y profesional. La capacitación, el respaldo científico y la comunidad cambiaron mi forma de ver el futuro."</p>
-<div class="test-name">Valentina R.</div><div class="test-role">Distribuidora independiente</div>
-</div>
-<div class="test-grid">
-<div class="test-card rv d1">
-<div class="test-card-top"><img src="img/testimonios/valentina.jpg" alt="Valentina R." class="test-avatar"><div><div class="test-name">Valentina R.</div><div class="test-role">Distribuidora independiente</div></div></div>
-<p class="test-q">"Empecé sin saber nada del rubro. Hoy tengo un equipo e ingresos que crecen cada mes."</p>
-</div>
-<div class="test-card rv d2">
-<div class="test-card-top"><img src="img/testimonios/carolina.jpg" alt="Dra. Carolina M." class="test-avatar"><div><div class="test-name">Dra. Carolina M.</div><div class="test-role">Profesional de la salud</div></div></div>
-<p class="test-q">"Como médica, me convenció la ciencia detrás del negocio. Hay investigación real."</p>
-</div>
-<div class="test-card rv d3">
-<div class="test-card-top"><img src="img/testimonios/martin.jpg" alt="Martín L." class="test-avatar"><div><div class="test-name">Martín L.</div><div class="test-role">Emprendedor</div></div></div>
-<p class="test-q">"Encontré un modelo que genera ingresos mientras sigo con mi trabajo."</p>
 </div>
 </div>
 </div>
@@ -332,12 +325,12 @@ Hablar con un asesor en vivo</a>
 <footer class="footer">
 <div class="container">
 <div class="foot-grid">
-<div><div class="foot-brand">Piu Bella <span>Spa</span></div><p class="foot-tag">Capacitación, mentoría y modelo de negocio en bienestar. Marcela Viviana Miron.</p></div>
+<div><img class="foot-logo" src="img/logo/logo-completo.png" alt="Più Bella Spa" width="150" height="139"><p class="foot-tag">Capacitación, mentoría y modelo de negocio en bienestar. Marcela Viviana Miron.</p></div>
 <div class="foot-col"><div class="foot-col-t">Secciones</div><a href="paginas/capacitacion.html">Capacitación</a><a href="paginas/cuidado-piel.html">Cuidado de piel</a><a href="paginas/marcela.html">Sobre Marcela</a><a href="paginas/puntacana.html">Viaje a Punta Cana</a><a href="paginas/epigenetica.html">Epigenética</a></div>
 <div class="foot-col"><div class="foot-col-t">Contacto</div><a href="https://wa.me/5491162652028" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:contacto@piubellaspa.com">Email</a><a href="https://instagram.com/piubellaspa" target="_blank" rel="noopener">Instagram</a></div>
 <div class="foot-col"><div class="foot-col-t">Legal</div><a href="#">Política de privacidad</a><a href="#">Términos</a></div>
 </div>
-<div class="foot-bot"><span class="foot-copy">© 2026 Piu Bella Spa · Marcela Viviana Miron · Distribuidora independiente</span></div>
+<div class="foot-bot"><span class="foot-copy">© 2026 Più Bella Spa · Marcela Viviana Miron · Distribuidora independiente</span><span class="foot-copy">Sitio creado por VDNstudio by Cesar Notario · v1.0</span></div>
 </div>
 </footer>
 
@@ -358,6 +351,6 @@ Hablar con un asesor en vivo</a>
 </div>
 </div>
 
-<script src="main.js"></script>
+<script src="main.js?v=1.0"></script>
 </body>
 </html>
