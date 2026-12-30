@@ -78,7 +78,7 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('scroll', () => {
       const r = heroWrap.getBoundingClientRect();
       if (r.bottom > 0 && r.top < innerHeight) {
-        const img = heroWrap.querySelector('.hero-bg img');
+        const img = heroWrap.querySelector('.hero-fotos');
         if (img) {
           const s = -r.top / (r.height + innerHeight);
           img.style.transform = 'scale(' + (1 + s * 0.08) + ') translateY(' + (s * 35) + 'px)';
